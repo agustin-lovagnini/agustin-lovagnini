@@ -5,7 +5,7 @@
 
 <div align="center">
   <img
-    src="./banner-github.png?v=2"
+    src="./banner-github-v2.png"
     alt="Banner de Agustín Lovagnini"
     width="100%"
   />
