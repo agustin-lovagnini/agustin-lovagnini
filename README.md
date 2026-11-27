@@ -1,48 +1,78 @@
+
 <!-- ========================= -->
 <!-- BANNER -->
 <!-- ========================= -->
 
 <div align="center">
-
   <img
     src="./banner-github.png"
     alt="Banner de Agustín Lovagnini"
     width="100%"
   />
 
+  <h1>Agustín Lovagnini</h1>
+
+  <h3>Full Stack Developer | Frontend · UI/UX</h3>
+
+  <p>Transformando ideas en experiencias digitales.</p>
+
+  <img src="https://img.shields.io/badge/Disponible_para_nuevas_oportunidades-238636?style=flat-square" alt="Disponible para nuevas oportunidades" />
+
+  <br><br>
+
+  <a href="https://agustinlovagnini.com/">
+    <img src="https://img.shields.io/badge/Portfolio-MI_SITIO_WEB-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio profesional" />
+  </a>
+  <a href="https://www.linkedin.com/in/agustinlovagnini">
+    <img src="https://img.shields.io/badge/LinkedIn-CONECTEMOS-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:agustin.lovagnini.a@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-CONTACTAME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </div>
 
-<br>
-
-<!-- ========================= -->
-<!-- REDES -->
-<!-- ========================= -->
-
-<p align="center">
-  <a href="https://github.com/agustin-lovagnini"><img src="https://img.shields.io/badge/GitHub-MIS%20TRABAJOS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/agustinlovagnini"><img src="https://img.shields.io/badge/LinkedIn-SEGUIME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:agustin.lovagnini.a@gmail.com"><img src="https://img.shields.io/badge/Gmail-CONTACTAME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-</p>
-
-<br>
+---
 
 <!-- ========================= -->
 <!-- SOBRE MÍ -->
 <!-- ========================= -->
 
-<h1>👨‍💻 Sobre mí</h1>
+## 👨‍💻 Sobre mí
 
-Soy **Desarrollador Front-end con conocimientos de Backend**, enfocado en la creación de aplicaciones web modernas.
+Soy **Desarrollador Full Stack**, con especial interés en el Frontend, el diseño de interfaces, la accesibilidad y la experiencia de usuario.
 
-Me gusta transformar ideas en aplicaciones **funcionales, responsive y con una buena experiencia de usuario**, combinando desarrollo y diseño.
+Me gusta combinar diseño y tecnología para crear aplicaciones modernas, funcionales y responsivas. Mi formación en Backend me permite comprender el desarrollo de una aplicación de principio a fin y construir soluciones completas.
 
-Actualmente trabajo con tecnologías como **HTML, CSS, JavaScript, React, Node.js, Express y MongoDB**, mientras continúo formándome para crecer como **Full Stack Developer**.
+Disfruto aprender, enfrentar nuevos desafíos y mejorar continuamente mi forma de escribir código.
 
-- 📍 Buenos Aires, Argentina
-- 🎓 En formación continua en desarrollo Front-end y Backend
-- 🚀 Desarrollo proyectos personales y académicos
-- 💼 Abierto a nuevas oportunidades profesionales
-- 🌱 Siempre aprendiendo nuevas tecnologías y buenas prácticas
+- 📍 Buenos Aires, Argentina.
+- 💻 Más de 3 años aprendiendo y escribiendo código.
+- 🎓 Carrera de Desarrollo Full Stack finalizada en Coderhouse.
+- 📱 Actualmente formándome en desarrollo de aplicaciones móviles.
+- 🚀 Desarrollo proyectos personales y académicos.
+- 💼 Abierto a nuevas oportunidades profesionales.
 
-<br>
+---
+
+<!-- ========================= -->
+<!-- PORTFOLIO PROFESIONAL -->
+<!-- ========================= -->
+
+<div align="center">
+
+  <h2>🌐 Mi portfolio profesional</h2>
+
+  Un espacio donde comparto quién soy, mi formación, mis conocimientos y los proyectos que forman parte de mi evolución como desarrollador.
+
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,vercel" alt="Tecnologías del portfolio" />
+
+  <br><br>
+
+  <a href="https://agustinlovagnini.com/">
+    <img src="https://img.shields.io/badge/agustinlovagnini.com-VISITAR_PORTFOLIO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visitar portfolio" />
+  </a>
+
+</div>
 
 ---
 
@@ -52,35 +82,131 @@ Actualmente trabajo con tecnologías como **HTML, CSS, JavaScript, React, Node.j
 
 <div align="center">
 
-<h1>💻 Stack tecnológico</h1>
+  <h2>💻 Stack tecnológico</h2>
 
-<br>
+  <h3>Frontend</h3>
 
-<h1>🎨 Lenguajes y tecnologías</h1>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,bootstrap,vite&perline=10" alt="Tecnologías Frontend" />
 
-<h2>Desarrollo Front-end & Backend</h2>
+  <h3>Backend y bases de datos</h3>
 
-<img
-  src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,js,react,nextjs,vite,nodejs,express,mongodb,mysql&perline=13"
-  alt="Lenguajes y tecnologías"
-  width="900"
-/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&perline=5" alt="Tecnologías Backend" />
 
-<br><br>
+  <h3>Herramientas de desarrollo y diseño</h3>
 
-<h1>🛠️ Herramientas</h1>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,figma,vscode,npm,postman&perline=8" alt="Herramientas de desarrollo" />
 
-<h2>Herramientas que utilizo en desarrollo y diseño</h2>
+  <h3>Actualmente aprendiendo</h3>
 
-<img
-  src="https://skillicons.dev/icons?i=git,github,vercel,firebase,figma,vscode,npm&perline=7"
-  alt="Herramientas"
-  width="550"
-/>
+  <img src="https://skillicons.dev/icons?i=react,ts&perline=2" alt="React y TypeScript" />
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
 
 </div>
 
-<br>
+---
+
+<!-- ========================= -->
+<!-- PROYECTOS DESTACADOS -->
+<!-- ========================= -->
+
+## 🚀 Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🌐 Portfolio profesional
+
+Mi sitio web personal, desarrollado para presentar mi perfil profesional, formación, tecnologías y proyectos.
+
+**Tecnologías:** Next.js, React, TypeScript y Tailwind CSS.
+
+<a href="https://agustinlovagnini.com/">
+  <img src="https://img.shields.io/badge/VER_PROYECTO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portfolio" />
+</a>
+
+<a href="https://github.com/agustin-lovagnini/agustin-lovagnini-cv">
+  <img src="https://img.shields.io/badge/VER_CÓDIGO-181717?style=for-the-badge&logo=github" alt="Ver código" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 TaskFlow App
+
+Aplicación móvil de gestión de tareas que estoy desarrollando durante mi formación en desarrollo de aplicaciones.
+
+**Tecnologías:** React Native, Expo y TypeScript.
+
+![Estado](https://img.shields.io/badge/En_desarrollo-EAB308?style=flat-square)
+
+<a href="https://github.com/agustin-lovagnini/TaskFlow-App">
+  <img src="https://img.shields.io/badge/VER_CÓDIGO-181717?style=for-the-badge&logo=github" alt="Ver código" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Resto API
+
+Proyecto final de mi formación Backend, enfocado en el desarrollo de una API REST, autenticación y gestión de datos.
+
+**Tecnologías:** Node.js, Express, MongoDB y JWT.
+
+</td>
+<td width="50%" valign="top">
+
+### 📻 Luzu Radio Streaming
+
+Proyecto web desarrollado durante mi formación Frontend, inspirado en una plataforma de streaming.
+
+**Tecnologías:** HTML, CSS y JavaScript.
+
+<a href="https://agustin-lovagnini.github.io/proyecto-paginaweb-luzu-radio-streaming/">
+  <img src="https://img.shields.io/badge/VER_PROYECTO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver proyecto" />
+</a>
+
+<a href="https://github.com/agustin-lovagnini/proyecto-paginaweb-luzu-radio-streaming">
+  <img src="https://img.shields.io/badge/VER_CÓDIGO-181717?style=for-the-badge&logo=github" alt="Ver código" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/agustin-lovagnini?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-VER_TODOS_MIS_REPOSITORIOS-181717?style=for-the-badge&logo=github" alt="Todos mis repositorios" />
+  </a>
+</div>
+
+---
+
+<!-- ========================= -->
+<!-- FORMACIÓN -->
+<!-- ========================= -->
+
+## 🎓 Formación y aprendizaje
+
+**Carrera de Desarrollo Full Stack — Coderhouse**
+
+- Desarrollo Web — Top 10.
+- JavaScript — Top 10.
+- React JS.
+- SQL y bases de datos.
+- Backend I, II y III.
+
+**Actualmente cursando**
+
+- Desarrollo de aplicaciones con React Native y Expo.
+
+También continúo profundizando de manera autodidacta en Next.js, TypeScript, arquitectura de aplicaciones y buenas prácticas de desarrollo.
 
 ---
 
@@ -90,139 +216,26 @@ Actualmente trabajo con tecnologías como **HTML, CSS, JavaScript, React, Node.j
 
 <div align="center">
 
-<h1>⚙️ GitHub Analytics</h1>
+  <h2>📊 GitHub Analytics</h2>
 
-<br>
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=agustin-lovagnini&theme=github_dark"
+    alt="Actividad de GitHub"
+    width="100%"
+  />
 
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=agustin-lovagnini&theme=github_dark"
-  alt="Estadísticas de GitHub"
-  width="48%"
-/>&nbsp;&nbsp;<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=agustin-lovagnini&theme=github_dark"
-  alt="Lenguajes más utilizados"
-  width="48%"
-/>
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=agustin-lovagnini&theme=github_dark"
+    alt="Estadísticas de GitHub"
+    width="48%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=agustin-lovagnini&theme=github_dark"
+    alt="Lenguajes utilizados"
+    width="48%"
+  />
 
 </div>
-
-<br>
-
----
-
-<!-- ========================= -->
-<!-- PROYECTOS DESTACADOS -->
-<!-- ========================= -->
-
-<div align="center">
-
-<h1>🚀 Proyectos destacados</h1>
-
-<br>
-
-<table width="100%">
-<tr>
-
-<!-- ========================= -->
-<!-- LUZU RADIO -->
-<!-- ========================= -->
-
-<td width="50%" align="center" valign="top">
-
-<h1>📻 Luzu Radio Streaming</h1>
-
-<br>
-
-<div style="height: 70px;">
-  <h2>
-    Proyecto web desarrollado como parte de mi formación Front-end.
-  </h2>
-</div>
-
-<br>
-
-<a href="https://github.com/agustin-lovagnini/proyecto-paginaweb-luzu-radio-streaming">
-  <img
-    src="https://img.shields.io/badge/GitHub-VER%20CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white"
-    alt="Ver código"
-    height="45"
-  />
-</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<a href="https://agustin-lovagnini.github.io/proyecto-paginaweb-luzu-radio-streaming/">
-  <img
-    src="https://img.shields.io/badge/VER%20PROYECTO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=0D1117"
-    alt="Ver proyecto"
-    height="45"
-  />
-</a>
-
-<br><br>
-
-</td>
-
-<!-- ========================= -->
-<!-- MI CV -->
-<!-- ========================= -->
-
-<td width="50%" align="center" valign="top">
-
-<h1>👨‍💻 Mi CV Web</h1>
-
-<br>
-
-<div style="height: 70px;">
-  <h2>
-    CV y portfolio web donde presento mi perfil, conocimientos y proyectos.
-  </h2>
-</div>
-
-<br>
-
-<a href="https://github.com/agustin-lovagnini/agustin-lovagnini-cv-web">
-  <img
-    src="https://img.shields.io/badge/GitHub-VER%20CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white"
-    alt="Ver código"
-    height="45"
-  />
-</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<a href="https://agustin-lovagnini.github.io/agustin-lovagnini-cv-web/">
-  <img
-    src="https://img.shields.io/badge/VER%20PROYECTO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=0D1117"
-    alt="Ver proyecto"
-    height="45"
-  />
-</a>
-
-<br><br>
-
-</td>
-
-</tr>
-</table>
-
-<!-- ========================= -->
-<!-- TODOS LOS REPOSITORIOS -->
-<!-- ========================= -->
-
-<br>
-
-<a href="https://github.com/agustin-lovagnini?tab=repositories">
-  <img
-    src="https://img.shields.io/badge/GitHub-VER%20TODOS%20MIS%20REPOSITORIOS-181717?style=for-the-badge&logo=github&logoColor=4ADE80&logoSize=auto"
-    alt="Ver todos mis repositorios"
-    width="430"
-  />
-</a>
-
-</div>
-
-<br>
 
 ---
 
@@ -232,20 +245,22 @@ Actualmente trabajo con tecnologías como **HTML, CSS, JavaScript, React, Node.j
 
 <div align="center">
 
-<h1>🤝 Conectemos</h1>
+  <h2>🤝 Conectemos</h2>
 
-<h2>
-Siempre estoy abierto a <strong>nuevos proyectos, oportunidades y desafíos.</strong>
-</h2>
+  Estoy abierto a nuevas oportunidades profesionales, proyectos y desafíos que me permitan seguir creciendo y aportar valor a un equipo de desarrollo.
 
-<br>
+  <a href="https://agustinlovagnini.com/">
+    <img src="https://img.shields.io/badge/Portfolio-SITIO_WEB-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/agustinlovagnini">
+    <img src="https://img.shields.io/badge/LinkedIn-CONECTEMOS-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:agustin.lovagnini.a@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-CONTACTAME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 
-<p align="center">
-<a href="mailto:agustin.lovagnini.a@gmail.com"><img src="https://img.shields.io/badge/Gmail-CONTÁCTAME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contactame por Gmail" height="42"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/agustinlovagnini"><img src="https://img.shields.io/badge/LinkedIn-SEGUIME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Seguime en LinkedIn" height="42"></a>
-</p>
+  <br><br>
 
-<br>
+  <i>Cada proyecto es una oportunidad para aprender, mejorar y construir algo nuevo.</i>
 
 </div>
-
----
