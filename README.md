@@ -16,18 +16,18 @@
 
   <p>Transformando ideas en experiencias digitales.</p>
 
-  <img src="https://img.shields.io/badge/Disponible_para_nuevas_oportunidades-238636?style=flat-square" alt="Disponible para nuevas oportunidades" />
+  <img src="./assets/badges/disponible.svg" alt="Disponible para nuevas oportunidades" />
 
   <br><br>
 
   <a href="https://agustinlovagnini.com/">
-    <img src="https://img.shields.io/badge/Portfolio-MI_SITIO_WEB-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio profesional" />
+    <img src="./assets/badges/portfolio-principal.svg" alt="Portfolio profesional" />
   </a>
   <a href="https://www.linkedin.com/in/agustinlovagnini">
-    <img src="https://img.shields.io/badge/LinkedIn-CONECTEMOS-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="./assets/badges/linkedin-blanco.svg" alt="LinkedIn" />
   </a>
   <a href="mailto:agustin.lovagnini.a@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-CONTACTAME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="./assets/badges/gmail.svg" alt="Gmail" />
   </a>
 </div>
 
@@ -69,7 +69,7 @@ Disfruto aprender, enfrentar nuevos desafíos y mejorar continuamente mi forma d
   <br><br>
 
   <a href="https://agustinlovagnini.com/">
-    <img src="https://img.shields.io/badge/agustinlovagnini.com-VISITAR_PORTFOLIO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visitar portfolio" />
+    <img src="./assets/badges/visitar-portfolio.svg" alt="Visitar portfolio" />
   </a>
 
 </div>
@@ -102,8 +102,8 @@ Disfruto aprender, enfrentar nuevos desafíos y mejorar continuamente mi forma d
 
   <br><br>
 
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="./assets/badges/react-native.svg" alt="React Native" />
+  <img src="./assets/badges/expo.svg" alt="Expo" />
 
 </div>
 
@@ -126,11 +126,11 @@ Mi sitio web personal, desarrollado para presentar mi perfil profesional, formac
 **Tecnologías:** Next.js, React, TypeScript y Tailwind CSS.
 
 <a href="https://agustinlovagnini.com/">
-  <img src="https://img.shields.io/badge/VER_PROYECTO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portfolio" />
+  <img src="./assets/badges/ver-proyecto.svg" alt="Ver portfolio" />
 </a>
 
 <a href="https://github.com/agustin-lovagnini/agustin-lovagnini-cv">
-  <img src="https://img.shields.io/badge/VER_CÓDIGO-181717?style=for-the-badge&logo=github" alt="Ver código" />
+  <img src="./assets/badges/ver-codigo.svg" alt="Ver código" />
 </a>
 
 </td>
@@ -142,10 +142,10 @@ Aplicación móvil de gestión de tareas que estoy desarrollando durante mi form
 
 **Tecnologías:** React Native, Expo y TypeScript.
 
-![Estado](https://img.shields.io/badge/En_desarrollo-EAB308?style=flat-square)
+![Estado](./assets/badges/en-desarrollo.svg)
 
 <a href="https://github.com/agustin-lovagnini/TaskFlow-App">
-  <img src="https://img.shields.io/badge/VER_CÓDIGO-181717?style=for-the-badge&logo=github" alt="Ver código" />
+  <img src="./assets/badges/ver-codigo.svg" alt="Ver código" />
 </a>
 
 </td>
@@ -169,11 +169,11 @@ Proyecto web desarrollado durante mi formación Frontend, inspirado en una plata
 **Tecnologías:** HTML, CSS y JavaScript.
 
 <a href="https://agustin-lovagnini.github.io/proyecto-paginaweb-luzu-radio-streaming/">
-  <img src="https://img.shields.io/badge/VER_PROYECTO-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver proyecto" />
+  <img src="./assets/badges/ver-proyecto.svg" alt="Ver proyecto" />
 </a>
 
 <a href="https://github.com/agustin-lovagnini/proyecto-paginaweb-luzu-radio-streaming">
-  <img src="https://img.shields.io/badge/VER_CÓDIGO-181717?style=for-the-badge&logo=github" alt="Ver código" />
+  <img src="./assets/badges/ver-codigo.svg" alt="Ver código" />
 </a>
 
 </td>
@@ -182,7 +182,7 @@ Proyecto web desarrollado durante mi formación Frontend, inspirado en una plata
 
 <div align="center">
   <a href="https://github.com/agustin-lovagnini?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-VER_TODOS_MIS_REPOSITORIOS-181717?style=for-the-badge&logo=github" alt="Todos mis repositorios" />
+    <img src="./assets/badges/todos-repositorios.svg" alt="Todos mis repositorios" />
   </a>
 </div>
 
@@ -250,13 +250,13 @@ También continúo profundizando de manera autodidacta en Next.js, TypeScript, a
   Estoy abierto a nuevas oportunidades profesionales, proyectos y desafíos que me permitan seguir creciendo y aportar valor a un equipo de desarrollo.
 
   <a href="https://agustinlovagnini.com/">
-    <img src="https://img.shields.io/badge/Portfolio-SITIO_WEB-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="./assets/badges/portfolio-contacto.svg" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/agustinlovagnini">
-    <img src="https://img.shields.io/badge/LinkedIn-CONECTEMOS-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="./assets/badges/linkedin-blanco.svg" alt="LinkedIn" />
   </a>
   <a href="mailto:agustin.lovagnini.a@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-CONTACTAME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="./assets/badges/gmail.svg" alt="Gmail" />
   </a>
 
   <br><br>
